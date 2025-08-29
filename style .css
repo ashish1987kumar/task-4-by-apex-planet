@@ -1,0 +1,22 @@
+ body {
+            font-family: 'Inter', sans-serif;
+            background-color: #020a1a;
+            color: #01050b;
+            background: black;
+        }
+
+        /* Basic styling for sections and containers */
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /* Custom styling for the smooth scroll functionality */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        #about {
+          background-color: #020a1a;
+        }
